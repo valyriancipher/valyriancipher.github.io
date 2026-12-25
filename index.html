@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="cuelinks-verification" content="VERIFY-CL-BTTW41EF">
+  <meta name="google-site-verification" content="jSpoZsUI3db75m3_UI6K9WshAxmVWZg5zfSP84xsdng" />
+  <meta name="google-adsense-account" content="ca-pub-1055293481037434" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1055293481037434" crossorigin="anonymous"></script>
+  <title>Valyriancipher — Field Manuals &amp; Software Compendium</title>
+  <meta name="description" content="The Valyriancipher Compendium: 25 software chapters — offline Windows utilities, Mischat WebRTC, ClearRupee India calculators, and ValyrianPicks curated finds." />
+  <link rel="canonical" href="https://valyriancipher.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://valyriancipher.github.io/" />
+  <meta property="og:title" content="Field Manuals by Valyriancipher — 25 Open-Source Apps &amp; Web Hubs" />
+  <meta property="og:description" content="Offline-first Windows desktop utilities, Mischat WebRTC, ClearRupee consumer calculators, and ValyrianPicks curated Amazon.in finds." />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #1E1C15;
+      --bg-library: #27241B;
+      --parchment: #F3EAD6;
+      --parchment-warm: #E9DCBE;
+      --parchment-edge: #D5C49E;
+      --gold: #C7AA7A;
+      --gold-dim: #9D8356;
+      --ink: #1D1A14;
+      --ink-muted: #564D3E;
+      --sienna: #8C3B22;
+      --forest: #2F4836;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-deep);
+      color: #EFE6D2;
+      background-image:
+        radial-gradient(ellipse 80% 55% at 50% 18%, rgba(74, 65, 44, 0.42) 0%, rgba(30, 28, 21, 0.96) 72%),
+        radial-gradient(circle at 18% 82%, rgba(140, 59, 34, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 85% 75%, rgba(47, 72, 54, 0.12) 0%, transparent 45%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-book { font-family: 'Playfair Display', Georgia, serif; }
+
+    /* Tactile antique parchment surface */
+    .parchment-cover {
+      background:
+        radial-gradient(circle at 50% 35%, rgba(255, 252, 242, 0.55) 0%, rgba(235, 221, 192, 0.85) 75%, rgba(214, 196, 158, 0.95) 100%),
+        linear-gradient(135deg, #F6EFE0 0%, #EADDC2 100%);
+      color: var(--ink);
+      position: relative;
+      box-shadow:
+        -10px 16px 34px rgba(0, 0, 0, 0.52),
+        0 2px 6px rgba(0, 0, 0, 0.35),
+        inset 12px 0 18px -10px rgba(45, 32, 16, 0.35),
+        inset -3px 0 4px rgba(255, 255, 255, 0.55);
+      border-radius: 3px 10px 10px 3px;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+
+    /* Book spine crease */
+    .parchment-cover::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 11px;
+      width: 2px;
+      background: linear-gradient(to right, rgba(40, 28, 14, 0.25), rgba(255, 255, 255, 0.35));
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    /* Page thickness edge on right side */
+    .parchment-cover::after {
+      content: '';
+      position: absolute;
+      top: 3px;
+      bottom: 3px;
+      right: -5px;
+      width: 5px;
+      background: repeating-linear-gradient(
+        to right,
+        #E4D5B7 0px,
+        #CBB78E 1px,
+        #F5ECD8 2px
+      );
+      border-radius: 0 3px 3px 0;
+      box-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+      pointer-events: none;
+    }
+
+    /* Ornate double-framed inner plate */
+    .book-frame {
+      border: 1.5px solid var(--accent-color, #7A4A28);
+      position: relative;
+      height: 100%;
+    }
+    .book-frame::before {
+      content: '';
+      position: absolute;
+      inset: 4px;
+      border: 0.75px solid var(--accent-color, #7A4A28);
+      opacity: 0.55;
+      pointer-events: none;
+    }
+
+    /* Hero 3D Fanned Stage */
+    .hero-stage {
+      perspective: 1600px;
+    }
+    .hero-book-left {
+      transform: rotateY(14deg) rotateZ(-6.5deg) translateY(22px) scale(0.93);
+      z-index: 10;
+    }
+    .hero-book-center {
+      transform: translateY(-6px) scale(1.03);
+      z-index: 30;
+    }
+    .hero-book-right {
+      transform: rotateY(-14deg) rotateZ(6.5deg) translateY(22px) scale(0.93);
+      z-index: 20;
+    }
+    .hero-book:hover {
+      z-index: 40;
+      box-shadow:
+        0 28px 60px rgba(0, 0, 0, 0.65),
+        0 0 0 1px rgba(199, 170, 122, 0.45),
+        inset 12px 0 18px -10px rgba(45, 32, 16, 0.35);
+    }
+    .hero-book-left:hover { transform: rotateY(4deg) rotateZ(-2deg) translateY(-10px) scale(0.99); }
+    .hero-book-center:hover { transform: translateY(-18px) scale(1.06); }
+    .hero-book-right:hover { transform: rotateY(-4deg) rotateZ(2deg) translateY(-10px) scale(0.99); }
+
+    /* Shelf book hover */
+    .shelf-book {
+      cursor: pointer;
+    }
+    .shelf-book:hover {
+      transform: translateY(-10px) rotateY(-5deg);
+      box-shadow:
+        -14px 24px 40px rgba(0, 0, 0, 0.62),
+        0 0 0 1px rgba(199, 170, 122, 0.4),
+        inset 12px 0 18px -10px rgba(45, 32, 16, 0.35);
+    }
+
+    /* Open Book Spread Modal */
+    .book-spread {
+      background: linear-gradient(90deg, #EFE4CA 0%, #F7F0DF 47%, #D5C39C 50%, #F7F0DF 53%, #EDE1C5 100%);
+      color: var(--ink);
+      box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.78),
+        0 0 0 6px #3B2F21,
+        0 0 0 8px rgba(199, 170, 122, 0.45);
+    }
+    @media (max-width: 767px) {
+      .book-spread {
+        background: linear-gradient(180deg, #F6EFE0 0%, #EFE4CA 100%);
+      }
+      .hero-book-left, .hero-book-right {
+        transform: none;
+      }
+      .hero-book-center {
+        transform: none;
+      }
+    }
+
+    .giant-word {
+      font-size: clamp(2.8rem, 9.6vw, 8.4rem);
+      line-height: 0.88;
+      letter-spacing: -0.02em;
+      color: var(--gold);
+      text-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+      user-select: none;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #191711; }
+    ::-webkit-scrollbar-thumb { background: #4B4333; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #6B5F47; }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+</head>
+<body class="antialiased selection:bg-[#C7AA7A] selection:text-[#1D1A14]">
+
+  <!-- Top Navigation (ThreeUI Editorial Style) -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-[#1E1C15]/80 border-b border-[#C7AA7A]/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <svg class="w-8 h-8 shrink-0 drop-shadow-[0_2px_8px_rgba(30,215,96,0.45)]" viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="vcStoreG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#61f585"/><stop offset="100%" stop-color="#14b852"/></radialGradient></defs><circle cx="32" cy="32" r="30" fill="url(#vcStoreG)"/><path d="M21 25L32 42L43 25" fill="none" stroke="#051a0d" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="21" r="3.2" fill="#051a0d"/></svg>
+        <span class="font-display italic text-2xl sm:text-3xl font-semibold text-[#D6BC8D] tracking-wide group-hover:text-[#F3EAD6] transition-colors">Field Manuals</span>
+        <span class="hidden sm:inline-block text-[11px] uppercase tracking-[0.2em] text-[#9D8356]">by Valyriancipher</span>
+      </a>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="https://valyriancipher.github.io/picks/" target="_blank" rel="noopener noreferrer"
+           class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-[#B8E33A]/50 bg-[#B8E33A]/10 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#E6F5B8] hover:bg-[#B8E33A]/20 transition-colors">
+          ValyrianPicks ↗
+        </a>
+        <a href="https://valyriancipher.github.io/clearrupee/" target="_blank" rel="noopener noreferrer"
+           class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-[#C7AA7A]/35 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#E6D5B3] hover:bg-[#C7AA7A]/15 transition-colors">
+          ClearRupee ↗
+        </a>
+        <a href="https://valyriancipher.github.io/calc/" target="_blank" rel="noopener noreferrer"
+           class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-[#C7AA7A]/35 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#E6D5B3] hover:bg-[#C7AA7A]/15 transition-colors">
+          ValyrianCalc ↗
+        </a>
+        <button id="menuBtn" type="button" aria-label="Open Table of Contents Menu"
+                class="w-10 h-10 rounded-full bg-[#F3EAD6] text-[#1D1A14] flex items-center justify-center shadow-md hover:bg-white hover:scale-105 transition-all">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M5 9h14M5 15h14" />
+          </svg>
+        </button>
+        <a href="#collection"
+           class="px-4 sm:px-5 py-2.5 rounded-full bg-[#F3EAD6] text-[#1D1A14] text-[11px] font-bold uppercase tracking-[0.16em] shadow-md hover:bg-white hover:scale-105 transition-all">
+          The Collection
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Showcase Stage -->
+  <section id="top" class="relative pt-8 sm:pt-12 pb-16 sm:pb-24 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 relative">
+      <!-- Subtle volume badge -->
+      <div class="flex items-center justify-center gap-3 mb-2">
+        <span class="h-px w-8 bg-[#C7AA7A]/40"></span>
+        <span id="heroVolLabel" class="text-[11px] uppercase tracking-[0.26em] text-[#C7AA7A] font-medium">Volume I · Flagship Editions</span>
+        <span class="h-px w-8 bg-[#C7AA7A]/40"></span>
+      </div>
+
+      <!-- Giant Sweeping Italic Title behind the 3 books -->
+      <div class="relative text-center select-none -mb-8 sm:-mb-16 md:-mb-20 z-0">
+        <h1 id="heroBackdropWord" class="font-display italic font-semibold giant-word">Valyriancipher</h1>
+      </div>
+
+      <!-- 3 Fanned Books Showcase -->
+      <div id="heroFan" class="hero-stage relative z-10 grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-0 max-w-4xl mx-auto items-center justify-items-center pt-4">
+        <!-- Injected by JS -->
+      </div>
+
+      <!-- Trio Switcher Controls -->
+      <div class="mt-10 sm:mt-14 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <div class="inline-flex items-center gap-1 p-1 rounded-full bg-[#17150F]/80 border border-[#C7AA7A]/20">
+          <button type="button" data-trio="0" class="trio-btn px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all">I · Flagships</button>
+          <button type="button" data-trio="1" class="trio-btn px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all">II · Dev &amp; Privacy</button>
+          <button type="button" data-trio="2" class="trio-btn px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all">III · Study &amp; Local</button>
+        </div>
+        <span class="text-xs text-[#A89A7E] italic font-display text-base">Click any book cover to open its chapter &amp; live playground</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Complete Collection (All 18 Chapters) -->
+  <section id="collection" class="relative py-14 sm:py-20 border-t border-[#C7AA7A]/15 bg-[#191711]/65">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+        <div>
+          <div class="text-[11px] uppercase tracking-[0.24em] text-[#C7AA7A] mb-2">Complete Compendium · Chapters I–XXV</div>
+          <h2 class="font-display italic text-4xl sm:text-5xl font-semibold text-[#F3EAD6] leading-none">All Chapters of the Book</h2>
+          <p class="text-sm text-[#B4A68B] mt-2.5 max-w-xl">Every offline Windows utility and web hub built by Valyriancipher, bound as its own illustrated chapter. Open any volume to inspect highlights, grab the release, or test live browser playgrounds.</p>
+        </div>
+
+        <!-- View Toggle & Search -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full md:w-auto">
+          <div class="relative flex-1 sm:w-64">
+            <input id="searchInput" type="search" placeholder="Search chapters (e.g. EMI, PDF, OMR)..."
+                   class="w-full pl-9 pr-3.5 py-2.5 rounded-full bg-[#242118] border border-[#C7AA7A]/25 text-xs text-[#F3EAD6] placeholder-[#8E8066] focus:outline-none focus:border-[#C7AA7A]" />
+            <svg class="w-4 h-4 text-[#9D8356] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="7" /><path stroke-linecap="round" d="m20 20-3.5-3.5" />
+            </svg>
+          </div>
+          <div class="inline-flex rounded-full bg-[#242118] border border-[#C7AA7A]/25 p-0.5 self-start sm:self-auto">
+            <button id="viewShelfBtn" type="button" class="px-3 py-1.5 rounded-full text-xs font-semibold transition-all">Covers</button>
+            <button id="viewIndexBtn" type="button" class="px-3 py-1.5 rounded-full text-xs font-semibold transition-all">Index</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Volume / Category Filter Pills -->
+      <div id="categoryBar" class="flex flex-wrap items-center gap-2 mb-8">
+        <!-- Injected by JS -->
+      </div>
+
+      <!-- Chapters Shelf / Table of Contents Container -->
+      <div id="chaptersContainer"></div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="hidden text-center py-16 border border-dashed border-[#C7AA7A]/25 rounded-2xl">
+        <p class="font-display italic text-2xl text-[#D6BC8D]">No chapters match that search.</p>
+        <button id="resetFilterBtn" type="button" class="mt-3 px-4 py-2 rounded-full bg-[#F3EAD6] text-[#1D1A14] text-xs font-bold uppercase tracking-wider hover:bg-white">Show All 18 Chapters</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Support the Author Colophon -->
+  <section class="py-12 border-t border-[#C7AA7A]/15">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="rounded-2xl border border-[#C7AA7A]/25 bg-gradient-to-br from-[#2A261C] to-[#1D1B14] p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <div class="text-[10px] uppercase tracking-[0.26em] text-[#C7AA7A] mb-1.5">Colophon &amp; Patronage</div>
+          <h3 class="font-display italic text-3xl text-[#F3EAD6] font-semibold">Keep the Field Manuals Free &amp; Open</h3>
+          <p class="text-sm text-[#B4A68B] mt-1.5 max-w-xl">Every tool in this compendium is free, offline-first, and open source on GitHub. If a chapter saved you time or money, you can support the next edition.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <a href="https://www.buymeacoffee.com/valyriancipher" target="_blank" rel="noopener noreferrer"
+             class="px-5 py-2.5 rounded-full bg-[#F3EAD6] text-[#1D1A14] text-xs font-bold uppercase tracking-[0.14em] hover:bg-white transition-all shadow-md">
+            ☕ Buy Me a Coffee
+          </a>
+          <a href="https://github.com/sponsors/valyriancipher" target="_blank" rel="noopener noreferrer"
+             class="px-5 py-2.5 rounded-full border border-[#C7AA7A]/40 text-[#E6D5B3] text-xs font-bold uppercase tracking-[0.14em] hover:bg-[#C7AA7A]/15 transition-all">
+            ♡ GitHub Sponsors
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial Footer -->
+  <footer class="border-t border-[#C7AA7A]/15 py-7 text-xs text-[#9B8E74]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+        <span class="font-display italic text-base text-[#D6BC8D]">Valyriancipher</span>
+        <span>·</span>
+        <a href="https://valyriancipher.github.io/mischat/" target="_blank" rel="noopener noreferrer" class="hover:text-[#F3EAD6] underline">Mischat</a>
+        <span>·</span>
+        <a href="https://valyriancipher.github.io/picks/" target="_blank" rel="noopener noreferrer" class="hover:text-[#F3EAD6] underline">ValyrianPicks</a>
+        <span>·</span>
+        <a href="https://valyriancipher.github.io/clearrupee/" target="_blank" rel="noopener noreferrer" class="hover:text-[#F3EAD6] underline">ClearRupee</a>
+        <span>·</span>
+        <a href="https://www.buymeacoffee.com/valyriancipher" target="_blank" rel="noopener noreferrer" class="hover:text-[#F3EAD6] underline">Buy Me a Coffee</a>
+        <span>·</span>
+        <a href="https://github.com/sponsors/valyriancipher" target="_blank" rel="noopener noreferrer" class="hover:text-[#F3EAD6] underline">Sponsors</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://github.com/valyriancipher" target="_blank" rel="noopener noreferrer" class="hover:text-[#F3EAD6]">GitHub</a>
+        <button type="button" data-policy="about" class="policy-trigger hover:text-[#F3EAD6]">About</button>
+        <button type="button" data-policy="privacy" class="policy-trigger hover:text-[#F3EAD6]">Privacy</button>
+        <button type="button" data-policy="contact" class="policy-trigger hover:text-[#F3EAD6]">Contact</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Table of Contents Menu Drawer -->
+  <div id="menuDrawer" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-xs flex justify-end">
+    <div class="w-full max-w-sm bg-[#1E1C15] border-l border-[#C7AA7A]/25 h-full flex flex-col p-6 overflow-y-auto">
+      <div class="flex items-center justify-between pb-4 border-b border-[#C7AA7A]/15">
+        <div>
+          <div class="text-[10px] uppercase tracking-[0.22em] text-[#C7AA7A]">Table of Contents</div>
+          <div class="font-display italic text-2xl text-[#F3EAD6]">Valyriancipher</div>
+        </div>
+        <button id="closeMenuBtn" type="button" aria-label="Close Menu" class="w-9 h-9 rounded-full border border-[#C7AA7A]/30 text-[#F3EAD6] hover:bg-[#C7AA7A]/15 flex items-center justify-center">✕</button>
+      </div>
+      <div id="drawerChapterList" class="py-4 space-y-1 flex-1 overflow-y-auto"></div>
+      <div class="pt-4 border-t border-[#C7AA7A]/15 flex flex-col gap-2">
+        <a href="https://valyriancipher.github.io/picks/" target="_blank" rel="noopener noreferrer" class="w-full text-center py-2.5 rounded-full bg-[#B8E33A] text-[#1D1A14] text-xs font-bold uppercase tracking-wider hover:opacity-90">Open ValyrianPicks Store ↗</a>
+        <a href="https://valyriancipher.github.io/clearrupee/" target="_blank" rel="noopener noreferrer" class="w-full text-center py-2.5 rounded-full bg-[#2F4836] text-[#F3EAD6] text-xs font-bold uppercase tracking-wider hover:opacity-90">Open ClearRupee Hub ↗</a>
+        <a href="https://www.buymeacoffee.com/valyriancipher" target="_blank" rel="noopener noreferrer" class="w-full text-center py-2.5 rounded-full bg-[#F3EAD6] text-[#1D1A14] text-xs font-bold uppercase tracking-wider hover:bg-white">☕ Buy Me a Coffee</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Open Book Spread Modal (Chapter Viewer + Live Playgrounds) -->
+  <div id="bookModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
+    <div class="book-spread relative w-full max-w-5xl rounded-xl overflow-hidden my-auto">
+      <button id="closeBookBtn" type="button" aria-label="Close Chapter"
+              class="absolute top-3 right-3 z-20 w-9 h-9 rounded-full bg-[#1D1A14] text-[#F3EAD6] text-sm font-bold flex items-center justify-center hover:scale-105 transition-transform shadow-md">✕</button>
+      <div id="bookSpreadBody" class="grid grid-cols-1 md:grid-cols-2 min-h-[480px] max-h-[84vh] overflow-y-auto">
+        <!-- Left & Right Book Pages injected by JS -->
+      </div>
+      <!-- Bottom Page Turn Bar -->
+      <div class="bg-[#231F17] text-[#E6D5B3] px-5 py-3 flex items-center justify-between text-xs border-t border-[#C7AA7A]/25">
+        <button id="prevChapterBtn" type="button" class="flex items-center gap-1.5 font-semibold hover:text-white transition-colors">← Previous Chapter</button>
+        <span id="modalChapterCounter" class="font-display italic text-base text-[#C7AA7A]">Chapter I of XXV</span>
+        <button id="nextChapterBtn" type="button" class="flex items-center gap-1.5 font-semibold hover:text-white transition-colors">Next Chapter →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Policy / Info Modal (About, Privacy, Contact) -->
+  <div id="policyModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-[#F3EAD6] text-[#1D1A14] rounded-xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border-2 border-[#8C3B22]/40 relative max-h-[82vh] overflow-y-auto">
+      <button id="closePolicyBtn" type="button" aria-label="Close Info" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-[#1D1A14] text-[#F3EAD6] text-xs font-bold flex items-center justify-center">✕</button>
+      <div id="policyModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-full bg-[#F3EAD6] text-[#1D1A14] text-xs font-bold shadow-xl border border-[#8C3B22]/30"></div>
+
+  <script>
+    const ROMAN = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','XXIII','XXIV','XXV'];
+
+    const ACCENTS = {
+      'AI & Voice': { color: '#8C3B22', soft: '#B85A3A', label: 'Vol. I · AI & Voice' },
+      'Web Hub': { color: '#2F4836', soft: '#4D7357', label: 'Vol. II · Consumer Web Hub' },
+      'Developer & Pro': { color: '#3F4B3B', soft: '#62735D', label: 'Vol. III · Developer & Privacy' },
+      'Productivity': { color: '#7D5B26', soft: '#A87D38', label: 'Vol. IV · Everyday Craft' },
+      'File Sharing': { color: '#2E3D4F', soft: '#4B637E', label: 'Vol. V · Local Network' },
+      'Study & Media': { color: '#632934', soft: '#8D3D4C', label: 'Vol. VI · Study & Cinema' }
+    };
+
+    const CHAPTERS = [
+      {
+        id: 'opendive', name: 'OpenDive', subtitle: 'The Desktop Companion',
+        tagline: 'Live-voice Skydive-style floating desktop assistant',
+        category: 'AI & Voice', tag: 'v1.4.0', playground: 'opendive', motif: 'compass',
+        repo: 'https://github.com/valyriancipher/OpenDive',
+        releases: 'https://github.com/valyriancipher/OpenDive/releases',
+        highlights: [
+          'Frosted light-glass floating pill with live reactive voice orb',
+          'Continuous hands-free voice in English, Hindi, and Hinglish',
+          'Ctrl+Shift global wake hotkey with mouse-takeover safety'
+        ]
+      },
+      {
+        id: 'clearrupee', name: 'ClearRupee', subtitle: 'The Honest Rupee',
+        tagline: '5 verified Indian consumer calculators & board book picker',
+        category: 'Web Hub', tag: 'Live Web', playground: 'clearrupee', motif: 'arch',
+        liveUrl: 'https://valyriancipher.github.io/clearrupee/',
+        repo: 'https://github.com/valyriancipher/clearrupee',
+        releases: 'https://valyriancipher.github.io/clearrupee/',
+        highlights: [
+          'No-Cost EMI GST Trap Checker & Jio/Airtel/Vi/BSNL ₹/day Finder',
+          'EV vs. Petrol 5-year real-cost calculator & Zero-BS Phone/Laptop Picker',
+          'CBSE Class 10 & 12 Board Book Picker (Oswaal, Educart, Arihant)'
+        ]
+      },
+      {
+        id: 'valyrianpicks', name: 'ValyrianPicks', subtitle: 'The Curated Store',
+        tagline: 'Handpicked watches & retro keychain digicams on Amazon.in',
+        category: 'Web Hub', tag: 'Live Store', playground: 'valyrianpicks', motif: 'compass',
+        liveUrl: 'https://valyriancipher.github.io/picks/',
+        repo: 'https://github.com/valyriancipher/picks',
+        releases: 'https://valyriancipher.github.io/picks/',
+        highlights: [
+          'Clean architectural product showcase with real product photos & zoom',
+          'Curated watches (Casio G-Shock, OLEVS, NIBOSI) & retro keychain digicams',
+          'Direct Amazon.in affiliate links, saved wishlist, and universal search'
+        ]
+      },
+      {
+        id: 'leakguard', name: 'LeakGuard', subtitle: 'The Quiet Redactor',
+        tagline: 'Auto-mask API keys, PANs & secrets before AI pastes',
+        category: 'Developer & Pro', tag: 'Live Demo', playground: 'leakguard', motif: 'cursor',
+        repo: 'https://github.com/valyriancipher/LeakGuard',
+        releases: 'https://github.com/valyriancipher/LeakGuard/releases',
+        highlights: [
+          'Masks OpenAI, Gemini, GitHub, AWS keys, emails & PAN offline',
+          '1-click restore when pasting AI answers back into your editor',
+          'Imports local .env files with zero cloud transmission'
+        ]
+      },
+      {
+        id: 'crashrewind', name: 'CrashRewind', subtitle: 'The Local Time Machine',
+        tagline: '100% local screen timeline & 60-second Crash Replay GIF',
+        category: 'Developer & Pro', tag: 'Live Demo', playground: 'crashrewind', motif: 'clock',
+        repo: 'https://github.com/valyriancipher/CrashRewind',
+        releases: 'https://github.com/valyriancipher/CrashRewind/releases',
+        highlights: [
+          'Smart change-only SQLite timeline stored strictly on your disk',
+          'Filter past screen frames by application window title',
+          'Export the last 60 seconds as a crisp Crash Replay GIF'
+        ]
+      },
+      {
+        id: 'livementor', name: 'LiveMentor', subtitle: 'The Guided Overlay',
+        tagline: 'Turn YouTube tutorials into live on-screen steps',
+        category: 'AI & Voice', tag: 'Windows', motif: 'compass',
+        repo: 'https://github.com/valyriancipher/LiveMentor',
+        releases: 'https://github.com/valyriancipher/LiveMentor/releases',
+        highlights: [
+          'Paste any tutorial URL to extract clean step-by-step checklists',
+          'Highlights the exact button on top of Blender, Excel, or VS Code',
+          'Ships with built-in starter lessons out of the box'
+        ]
+      },
+      {
+        id: 'ghostqa', name: 'GhostQA', subtitle: 'The Silent Watcher',
+        tagline: 'Record clicks once, catch visual regressions forever',
+        category: 'Developer & Pro', tag: 'QA Tool', motif: 'cursor',
+        repo: 'https://github.com/valyriancipher/GhostQA',
+        releases: 'https://github.com/valyriancipher/GhostQA/releases',
+        highlights: [
+          'Captures baseline screenshots automatically while you click through flows',
+          'Replays actions and flags pixel-level visual diff regressions',
+          'Exports self-contained shareable HTML QA reports'
+        ]
+      },
+      {
+        id: 'workspaceteleport', name: 'WorkspaceTeleport', subtitle: 'The Realm Switcher',
+        tagline: '1-hotkey PC switcher for Study, Code & Gaming',
+        category: 'Productivity', tag: 'Hotkey', motif: 'arch',
+        repo: 'https://github.com/valyriancipher/WorkspaceTeleport',
+        releases: 'https://github.com/valyriancipher/WorkspaceTeleport/releases',
+        highlights: [
+          'Ctrl+Alt+1/2/3 switches your entire desktop workspace in one second',
+          'Launches workspace URLs & apps while closing distractions',
+          'Includes a built-in live Windows RAM monitor'
+        ]
+      },
+      {
+        id: 'localshare', name: 'LocalShare', subtitle: 'The LAN Courier',
+        tagline: 'Offline Wi-Fi file sharing between PC & phone',
+        category: 'File Sharing', tag: 'Popular', motif: 'network',
+        repo: 'https://github.com/valyriancipher/LocalShare',
+        releases: 'https://github.com/valyriancipher/LocalShare/releases',
+        highlights: [
+          'Full local Wi-Fi transfer speeds with zero internet required',
+          'Instant QR-code pairing from any phone browser',
+          'No file-size caps, logins, or cloud uploads'
+        ]
+      },
+      {
+        id: 'droplink', name: 'DropLink', subtitle: 'The Quick Drop',
+        tagline: 'Instant local file & link drop utility over Wi-Fi',
+        category: 'File Sharing', tag: 'Native', motif: 'network',
+        repo: 'https://github.com/valyriancipher/DropLink',
+        releases: 'https://github.com/valyriancipher/DropLink/releases',
+        highlights: [
+          'Clean drag-and-drop LAN file and URL transfer',
+          'Fast, lightweight native Windows interface',
+          'Runs 100% inside your local network'
+        ]
+      },
+      {
+        id: 'pdfkit', name: 'PDFKit-Studio', subtitle: 'The Paper Binder',
+        tagline: 'Offline PDF merge, split & reorder toolkit',
+        category: 'Productivity', tag: 'Offline', motif: 'quill',
+        repo: 'https://github.com/valyriancipher/PDFKit-Studio',
+        releases: 'https://github.com/valyriancipher/PDFKit-Studio/releases',
+        highlights: [
+          'Process sensitive PDFs locally without uploading to unknown websites',
+          'Merge, split, and reorder pages in seconds',
+          'Zero watermarks or file-count limits'
+        ]
+      },
+      {
+        id: 'snapsort', name: 'SnapSort', subtitle: 'The Desk Archivist',
+        tagline: '1-click Downloads & Screenshots organizer',
+        category: 'Productivity', tag: 'Utility', motif: 'quill',
+        repo: 'https://github.com/valyriancipher/SnapSort',
+        releases: 'https://github.com/valyriancipher/SnapSort/releases',
+        highlights: [
+          'Sorts cluttered Downloads and Screenshots cleanly by type & date',
+          'Safe non-destructive moves — never deletes files',
+          'Instant offline execution'
+        ]
+      },
+      {
+        id: 'formatzero', name: 'FormatZero', subtitle: 'The Clean Slate',
+        tagline: 'Strip broken formatting from copied clipboard text',
+        category: 'Productivity', tag: 'Native', motif: 'quill',
+        repo: 'https://github.com/valyriancipher/FormatZero',
+        releases: 'https://github.com/valyriancipher/FormatZero/releases',
+        highlights: [
+          'Instant plain-text clipboard cleanup for PDFs & web pastes',
+          'Fixes broken line wraps, odd fonts, and stray spacing',
+          'Tiny background footprint'
+        ]
+      },
+      {
+        id: 'textsnap', name: 'TextSnap', subtitle: 'The Snippet Vault',
+        tagline: 'Fast reusable text & code snippet vault',
+        category: 'Productivity', tag: 'Native', motif: 'quill',
+        repo: 'https://github.com/valyriancipher/TextSnap',
+        releases: 'https://github.com/valyriancipher/TextSnap/releases',
+        highlights: [
+          'Save and search frequent replies, commands, and templates',
+          '1-click copy directly to clipboard',
+          '100% offline local storage'
+        ]
+      },
+      {
+        id: 'notescribe', name: 'NoteScribe', subtitle: 'The Quiet Ledger',
+        tagline: 'Clean local desktop notes without accounts',
+        category: 'Productivity', tag: 'Native', motif: 'quill',
+        repo: 'https://github.com/valyriancipher/NoteScribe',
+        releases: 'https://github.com/valyriancipher/NoteScribe/releases',
+        highlights: [
+          'Fast local markdown & plain notes with instant auto-save',
+          'Zero cloud lock-in, sync popups, or subscriptions',
+          'Built for study revisions and dev checklists'
+        ]
+      },
+      {
+        id: 'omrdesk', name: 'OMRDesk', subtitle: 'The Exam Proctor',
+        tagline: 'Floating digital OMR bubble sheet for exam prep',
+        category: 'Study & Media', tag: 'Exam Prep', motif: 'seal',
+        repo: 'https://github.com/valyriancipher/OMRDesk',
+        releases: 'https://github.com/valyriancipher/OMRDesk/releases',
+        highlights: [
+          'Floats neatly beside PDF sample papers & mock tests',
+          'Instant answer-key grading with score breakdown',
+          'Tailored for CBSE board & competitive exam practice'
+        ]
+      },
+      {
+        id: 'focusdock', name: 'FocusDock', subtitle: 'The Hourglass',
+        tagline: 'Minimal Pomodoro & deep-work timer dock',
+        category: 'Study & Media', tag: 'Study', motif: 'clock',
+        repo: 'https://github.com/valyriancipher/FocusDock',
+        releases: 'https://github.com/valyriancipher/FocusDock/releases',
+        highlights: [
+          'Distraction-free sprint timer with zero ads',
+          'Tracks daily study sessions locally on your PC',
+          'Compact dock layout that stays out of the way'
+        ]
+      },
+      {
+        id: 'readpure', name: 'ReadPure', subtitle: 'The Reading Room',
+        tagline: 'Distraction-free offline reading mode',
+        category: 'Study & Media', tag: 'Reading', motif: 'seal',
+        repo: 'https://github.com/valyriancipher/ReadPure',
+        releases: 'https://github.com/valyriancipher/ReadPure/releases',
+        highlights: [
+          'Clean editorial typography for long study chapters',
+          'Adjustable font size and warm reading comfort',
+          'Works completely offline'
+        ]
+      },
+      {
+        id: 'cinevault', name: 'CineVault', subtitle: 'The Film Archive',
+        tagline: 'Personal offline movie & watchlist catalog',
+        category: 'Study & Media', tag: 'Cinema', motif: 'seal',
+        repo: 'https://github.com/valyriancipher/CineVault',
+        releases: 'https://github.com/valyriancipher/CineVault/releases',
+        highlights: [
+          'Track watched films, ratings, and watchlists locally',
+          'No account, tracking, or ads',
+          'Instant filtering by genre and status'
+        ]
+      },
+      {
+        id: 'cbse2027', name: 'CBSE 2027 Studio', subtitle: 'The Board Companion',
+        tagline: 'CBSE Class 10 2027 board study studio & curated exam books',
+        category: 'Study & Media', tag: 'Live Web', playground: 'cbse2027', motif: 'arch',
+        liveUrl: 'https://valyriancipher.github.io/cbse-2027-studio/',
+        repo: 'https://github.com/valyriancipher/cbse-2027-studio',
+        releases: 'https://valyriancipher.github.io/cbse-2027-studio/',
+        highlights: [
+          'Focused Class 10 2027 board exam prep workspace in your browser',
+          'Direct links to curated Oswaal, Educart, and Arihant sample papers',
+          'Zero sign-up, instant load on phone or desktop'
+        ]
+      },
+      {
+        id: 'omnicommand', name: 'OmniCommand Center', subtitle: 'The Hardware Gauge',
+        tagline: 'Auto-branding Windows 11 system monitor & 10-point diagnostics',
+        category: 'Developer & Pro', tag: 'Windows 11', motif: 'clock',
+        repo: 'https://github.com/valyriancipher/omni-command-center',
+        releases: 'https://github.com/valyriancipher/omni-command-center/releases',
+        highlights: [
+          'Auto-detects ASUS, HP, Dell, Lenovo, Acer, and MSI branding automatically',
+          'Live CPU, RAM, battery, thermal, and 10-point system health diagnostics',
+          'Native lightweight Windows 11 utility with zero telemetry'
+        ]
+      },
+      {
+        id: 'mischat', name: 'Mischat', subtitle: 'The Private Wire',
+        tagline: 'No-SIM WebRTC chat, voice & video calling for school friends',
+        category: 'Web Hub', tag: 'v1.0.0 Live', playground: 'mischat', motif: 'compass',
+        liveUrl: 'https://valyriancipher.github.io/mischat/',
+        repo: 'https://github.com/valyriancipher/mischat',
+        releases: 'https://github.com/valyriancipher/mischat/releases',
+        highlights: [
+          'Peer-to-peer WebRTC text chat, voice calls, and video calls with zero SIM required',
+          'Runs live in any browser or as a standalone Windows app (Mischat.exe)',
+          'Private room links built for fast, frictionless chats with friends'
+        ]
+      },
+      {
+        id: 'bluehub', name: 'BlueHub', subtitle: 'The Signal Relay',
+        tagline: 'Fast local Bluetooth & device control hub for Windows',
+        category: 'File Sharing', tag: 'Windows', motif: 'compass',
+        repo: 'https://github.com/valyriancipher/BlueHub',
+        releases: 'https://github.com/valyriancipher/BlueHub/releases',
+        highlights: [
+          'Streamlined local Bluetooth device switching and file relay',
+          'Lightweight Windows utility with zero background bloat',
+          '100% open source on GitHub'
+        ]
+      },
+      {
+        id: 'valyriancalc', name: 'ValyrianCalc', subtitle: 'The Mechanical Desk',
+        tagline: 'Tactile 3D mechanical keyboard calculator with GST & scientific modes',
+        category: 'Web Hub', tag: 'v2.0 Live', motif: 'compass',
+        liveUrl: 'https://valyriancipher.github.io/calc/',
+        repo: 'https://github.com/valyriancipher/calc',
+        releases: 'https://github.com/valyriancipher/calc/releases',
+        highlights: [
+          '3D sculpted mechanical keycaps with Web Audio Thocky, MX Blue, and Retro switch profiles',
+          'Standard, Scientific (DEG/RAD), India GST, Discount, and live History Tape modes',
+          'Zero-install browser utility with full keyboard shortcuts'
+        ]
+      },
+      {
+        id: 'valyrianbeam', name: 'ValyrianBeam', subtitle: 'AirDrop Over Sound',
+        tagline: '0.8s acoustic chirp handshake + direct WebRTC P2P media & file transfer',
+        category: 'File Sharing', tag: 'v1.0.0 Live', motif: 'compass',
+        liveUrl: 'https://valyriancipher.github.io/beam/',
+        repo: 'https://github.com/valyriancipher/beam',
+        releases: 'https://github.com/valyriancipher/beam/releases',
+        highlights: [
+          '0.8-second 16-FSK sound-chirp handshake pairs nearby devices with zero login or Bluetooth',
+          'Direct peer-to-peer WebRTC streaming in 64 KB chunks for photos, videos, audio, and PDFs',
+          'Includes offline Pure Sound Text mode and Swiss Radar loopback self-test'
+        ]
+      }
+    ];
+
+    const TRIOS = [
+      { label: 'Volume I · Flagship Editions', word: 'Valyriancipher', ids: ['mischat', 'clearrupee', 'valyrianpicks'] },
+      { label: 'Volume II · Dev & Privacy Manuals', word: 'Crafted', ids: ['crashrewind', 'leakguard', 'ghostqa'] },
+      { label: 'Volume III · Study & Local Tools', word: 'Compendium', ids: ['omrdesk', 'localshare', 'pdfkit'] }
+    ];
+
+    let activeTrio = 0;
+    let activeCategory = 'All';
+    let searchQuery = '';
+    let viewMode = 'shelf';
+    let activeChapterIdx = 0;
+
+    // Bespoke vintage field-manual line-art SVG emblems
+    function getMotifSvg(motif, color) {
+      if (motif === 'arch') {
+        return `<svg viewBox="0 0 200 170" class="w-full h-full" fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 150 H178" stroke-width="1.2" opacity="0.5"/>
+          <path d="M55 150 V84 A45 45 0 0 1 145 84 V150" stroke-width="1.6"/>
+          <path d="M72 150 V92 A28 28 0 0 1 128 92 V150" stroke-width="1.2" opacity="0.7"/>
+          <rect x="86" y="98" width="28" height="52" rx="14" fill="${color}" fill-opacity="0.16" stroke-width="1.5"/>
+          <text x="100" y="131" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="${color}" stroke="none">₹</text>
+          <path d="M100 39 V12 M100 39 C85 32 76 20 76 12 M100 39 C115 32 124 20 124 12" stroke-width="1.2"/>
+          <circle cx="100" cy="10" r="3" fill="${color}"/>
+          <circle cx="76" cy="12" r="2.2" fill="${color}"/>
+          <circle cx="124" cy="12" r="2.2" fill="${color}"/>
+          <path d="M40 128 C34 112 36 96 44 82 M160 128 C166 112 164 96 156 82" stroke-width="1" opacity="0.65"/>
+          <circle cx="44" cy="78" r="2.5"/><circle cx="156" cy="78" r="2.5"/>
+          <path d="M84 150 C78 160 66 164 52 166 M100 150 V168 M116 150 C122 160 134 164 148 166" stroke-width="1.1" opacity="0.65"/>
+        </svg>`;
+      }
+      if (motif === 'compass') {
+        return `<svg viewBox="0 0 200 170" class="w-full h-full" fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="100" cy="86" r="54" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.65"/>
+          <circle cx="100" cy="86" r="42" stroke-width="1.6"/>
+          <circle cx="100" cy="86" r="14" fill="${color}" fill-opacity="0.15" stroke-width="1.4"/>
+          <polygon points="100,26 108,74 154,86 108,98 100,146 92,98 46,86 92,74" fill="${color}" fill-opacity="0.12" stroke-width="1.4"/>
+          <path d="M100 12 V26 M100 146 V160 M28 86 H46 M154 86 H172" stroke-width="1.2"/>
+          <rect x="26" y="34" width="16" height="12" rx="2" stroke-width="1" opacity="0.6"/>
+          <rect x="158" y="34" width="16" height="12" rx="2" stroke-width="1" opacity="0.6"/>
+          <rect x="26" y="124" width="16" height="12" rx="2" stroke-width="1" opacity="0.6"/>
+          <rect x="158" y="124" width="16" height="12" rx="2" stroke-width="1" opacity="0.6"/>
+          <circle cx="100" cy="86" r="4.5" fill="${color}"/>
+        </svg>`;
+      }
+      if (motif === 'cursor') {
+        return `<svg viewBox="0 0 200 170" class="w-full h-full" fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="100" cy="85" r="56" stroke-width="1" opacity="0.35"/>
+          <circle cx="100" cy="85" r="38" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.6"/>
+          <path d="M30 85 H170 M100 20 V150" stroke-width="0.9" opacity="0.35"/>
+          <path d="M100 32 L140 50 V90 C140 118 122 136 100 146 C78 136 60 118 60 90 V50 Z" fill="${color}" fill-opacity="0.12" stroke-width="1.7"/>
+          <path d="M84 86 L95 97 L118 72" stroke-width="2.2"/>
+          <circle cx="52" cy="52" r="3" fill="${color}" opacity="0.5"/>
+          <circle cx="148" cy="118" r="3" fill="${color}" opacity="0.5"/>
+        </svg>`;
+      }
+      if (motif === 'clock') {
+        return `<svg viewBox="0 0 200 170" class="w-full h-full" fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="100" cy="85" r="54" stroke-width="1.5"/>
+          <circle cx="100" cy="85" r="44" stroke-width="1" stroke-dasharray="2 5" opacity="0.7"/>
+          <path d="M100 85 V50 M100 85 L126 100" stroke-width="2"/>
+          <path d="M44 48 A64 64 0 0 1 156 48" stroke-width="1.3" opacity="0.65"/>
+          <polyline points="42,36 44,48 56,46" stroke-width="1.3" opacity="0.65"/>
+          <circle cx="100" cy="85" r="4.5" fill="${color}"/>
+        </svg>`;
+      }
+      if (motif === 'network') {
+        return `<svg viewBox="0 0 200 170" class="w-full h-full" fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="100" cy="85" r="46" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+          <line x1="60" y1="54" x2="140" y2="54" stroke-width="1.3"/>
+          <line x1="60" y1="54" x2="100" y2="124" stroke-width="1.3"/>
+          <line x1="140" y1="54" x2="100" y2="124" stroke-width="1.3"/>
+          <line x1="100" y1="85" x2="60" y2="54" stroke-width="1" opacity="0.6"/>
+          <line x1="100" y1="85" x2="140" y2="54" stroke-width="1" opacity="0.6"/>
+          <line x1="100" y1="85" x2="100" y2="124" stroke-width="1" opacity="0.6"/>
+          <circle cx="60" cy="54" r="10" fill="#F3EAD6" stroke-width="1.6"/>
+          <circle cx="140" cy="54" r="10" fill="#F3EAD6" stroke-width="1.6"/>
+          <circle cx="100" cy="124" r="10" fill="#F3EAD6" stroke-width="1.6"/>
+          <circle cx="100" cy="85" r="7" fill="${color}" fill-opacity="0.2" stroke-width="1.5"/>
+        </svg>`;
+      }
+      if (motif === 'seal') {
+        return `<svg viewBox="0 0 200 170" class="w-full h-full" fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="100" cy="85" r="50" stroke-width="1.5"/>
+          <circle cx="100" cy="85" r="40" stroke-width="0.9" opacity="0.65"/>
+          <rect x="74" y="55" width="52" height="60" rx="4" fill="${color}" fill-opacity="0.1" stroke-width="1.4"/>
+          <circle cx="88" cy="72" r="4" fill="${color}"/>
+          <circle cx="100" cy="72" r="4" stroke-width="1.3"/>
+          <circle cx="112" cy="72" r="4" stroke-width="1.3"/>
+          <circle cx="88" cy="87" r="4" stroke-width="1.3"/>
+          <circle cx="100" cy="87" r="4" fill="${color}"/>
+          <circle cx="112" cy="87" r="4" stroke-width="1.3"/>
+          <circle cx="88" cy="102" r="4" stroke-width="1.3"/>
+          <circle cx="100" cy="102" r="4" stroke-width="1.3"/>
+          <circle cx="112" cy="102" r="4" fill="${color}"/>
+        </svg>`;
+      }
+      // quill (default productivity)
+      return `<svg viewBox="0 0 200 170" class="w-full h-full" fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M52 138 C64 88 102 42 152 28 C142 74 114 112 66 130 Z" fill="${color}" fill-opacity="0.14" stroke-width="1.6"/>
+        <path d="M46 146 L142 38" stroke-width="1.4"/>
+        <path d="M40 146 H160" stroke-width="1.1" opacity="0.55"/>
+        <circle cx="152" cy="28" r="3" fill="${color}"/>
+        <path d="M74 110 H102 M86 94 H116 M98 78 H126" stroke-width="1" opacity="0.6"/>
+      </svg>`;
+    }
+
+    function renderBookCard(ch, idx, extraClass = '', isHero = false) {
+      const roman = ROMAN[idx] || String(idx + 1);
+      const accent = ACCENTS[ch.category] || ACCENTS['Productivity'];
+      const padClass = isHero ? 'p-4 sm:p-5 h-[375px] sm:h-[420px] w-[265px] sm:w-[290px]' : 'p-3.5 h-[335px] w-full';
+      const titleSize = isHero ? 'text-2xl sm:text-[28px]' : 'text-[22px]';
+      return `
+        <article data-open-idx="${idx}" tabindex="0" role="button" aria-label="Open Chapter ${roman}: ${ch.name}"
+                 class="parchment-cover ${padClass} ${extraClass} flex flex-col select-none text-center"
+                 style="--accent-color: ${accent.color};">
+          <div class="book-frame p-3.5 sm:p-4 flex flex-col justify-between">
+            <!-- Top Chapter Numeral & Title -->
+            <div class="pt-1">
+              <div class="text-[9px] uppercase tracking-[0.26em] font-semibold" style="color:${accent.color}">
+                Chapter · ${roman}
+              </div>
+              <h3 class="font-book font-bold ${titleSize} leading-tight text-[#1B1710] mt-1 tracking-tight">
+                ${ch.name}
+              </h3>
+              <p class="font-display italic text-[15px] text-[#5C4F3B] mt-0.5 leading-snug">
+                ${ch.subtitle}
+              </p>
+            </div>
+
+            <!-- Engraved Center Plate -->
+            <div class="my-2 flex-1 flex items-center justify-center px-2 overflow-hidden">
+              <div class="w-full max-w-[170px] h-[125px] sm:h-[145px]">
+                ${getMotifSvg(ch.motif, accent.color)}
+              </div>
+            </div>
+
+            <!-- Bottom Colophon Line -->
+            <div class="pt-2 border-t flex items-center justify-between text-[10px] font-semibold uppercase tracking-[0.14em]" style="border-color:${accent.color}33; color:${accent.color}">
+              <span>${ch.tag}</span>
+              <span class="opacity-80">${ch.playground ? 'Interactive ▸' : 'Open ▸'}</span>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderHero() {
+      const trio = TRIOS[activeTrio];
+      document.getElementById('heroVolLabel').textContent = trio.label;
+      document.getElementById('heroBackdropWord').textContent = trio.word;
+
+      const positions = ['hero-book hero-book-left', 'hero-book hero-book-center', 'hero-book hero-book-right'];
+      const html = trio.ids.map((id, pos) => {
+        const idx = CHAPTERS.findIndex(c => c.id === id);
+        return renderBookCard(CHAPTERS[idx], idx, positions[pos], true);
+      }).join('');
+      document.getElementById('heroFan').innerHTML = html;
+
+      document.querySelectorAll('.trio-btn').forEach(btn => {
+        const isOn = Number(btn.dataset.trio) === activeTrio;
+        btn.className = isOn
+          ? 'trio-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#F3EAD6] text-[#1D1A14] transition-all'
+          : 'trio-btn px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#B4A68B] hover:text-[#F3EAD6] transition-all';
+      });
+    }
+
+    function renderCategories() {
+      const cats = ['All', 'Web Hub', 'AI & Voice', 'Developer & Pro', 'Productivity', 'File Sharing', 'Study & Media'];
+      document.getElementById('categoryBar').innerHTML = cats.map(cat => {
+        const count = cat === 'All' ? CHAPTERS.length : CHAPTERS.filter(c => c.category === cat).length;
+        const active = cat === activeCategory;
+        return `<button type="button" data-cat="${cat}"
+                  class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all border ${
+                    active
+                      ? 'bg-[#F3EAD6] text-[#1D1A14] border-[#F3EAD6]'
+                      : 'bg-transparent text-[#C7B99D] border-[#C7AA7A]/25 hover:border-[#C7AA7A]/60 hover:text-[#F3EAD6]'
+                  }">${cat} <span class="opacity-65">(${count})</span></button>`;
+      }).join('');
+    }
+
+    function renderChapters() {
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = CHAPTERS.map((ch, idx) => ({ ch, idx })).filter(({ ch }) => {
+        const matchCat = activeCategory === 'All' || ch.category === activeCategory;
+        const matchQ = !q ||
+          ch.name.toLowerCase().includes(q) ||
+          ch.subtitle.toLowerCase().includes(q) ||
+          ch.tagline.toLowerCase().includes(q) ||
+          ch.category.toLowerCase().includes(q) ||
+          ch.highlights.some(h => h.toLowerCase().includes(q));
+        return matchCat && matchQ;
+      });
+
+      const container = document.getElementById('chaptersContainer');
+      const empty = document.getElementById('emptyState');
+
+      if (!filtered.length) {
+        container.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      if (viewMode === 'shelf') {
+        container.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-7';
+        container.innerHTML = filtered.map(({ ch, idx }) => renderBookCard(ch, idx, 'shelf-book', false)).join('');
+      } else {
+        container.className = 'divide-y divide-[#C7AA7A]/15 border-y border-[#C7AA7A]/20';
+        container.innerHTML = filtered.map(({ ch, idx }) => {
+          const roman = ROMAN[idx] || String(idx + 1);
+          return `
+            <div data-open-idx="${idx}" tabindex="0" role="button"
+                 class="py-4 px-2 sm:px-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-[#C7AA7A]/10 cursor-pointer transition-colors group">
+              <div class="flex items-baseline gap-4">
+                <span class="font-display italic text-lg text-[#C7AA7A] w-12 shrink-0">Ch. ${roman}</span>
+                <div>
+                  <span class="font-book font-bold text-lg text-[#F3EAD6] group-hover:text-white">${ch.name}</span>
+                  <span class="font-display italic text-base text-[#B4A68B] ml-2">— ${ch.subtitle}</span>
+                  <p class="text-xs text-[#9B8E74] mt-0.5">${ch.tagline}</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 pl-16 sm:pl-0 shrink-0">
+                <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-[#C7AA7A]/25 text-[#D6BC8D]">${ch.category}</span>
+                <span class="text-xs font-semibold text-[#F3EAD6] group-hover:translate-x-1 transition-transform">Open →</span>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // Sync view toggle styles
+      document.getElementById('viewShelfBtn').className = viewMode === 'shelf'
+        ? 'px-3 py-1.5 rounded-full text-xs font-semibold bg-[#F3EAD6] text-[#1D1A14]'
+        : 'px-3 py-1.5 rounded-full text-xs font-semibold text-[#B4A68B] hover:text-white';
+      document.getElementById('viewIndexBtn').className = viewMode === 'index'
+        ? 'px-3 py-1.5 rounded-full text-xs font-semibold bg-[#F3EAD6] text-[#1D1A14]'
+        : 'px-3 py-1.5 rounded-full text-xs font-semibold text-[#B4A68B] hover:text-white';
+    }
+
+    function renderDrawerList() {
+      document.getElementById('drawerChapterList').innerHTML = CHAPTERS.map((ch, idx) => `
+        <button type="button" data-open-idx="${idx}"
+                class="w-full text-left px-3 py-2 rounded-lg hover:bg-[#C7AA7A]/15 flex items-baseline justify-between gap-2 transition-colors">
+          <span class="text-xs text-[#F3EAD6] font-medium"><span class="font-display italic text-[#C7AA7A] mr-2">${ROMAN[idx]}.</span>${ch.name}</span>
+          <span class="text-[10px] text-[#9B8E74] truncate">${ch.category}</span>
+        </button>
+      `).join('');
+    }
+
+    // Build Right-Hand Page (Live Playground or Field Notes)
+    function buildRightPage(ch, accent) {
+      if (ch.playground === 'opendive') {
+        return `
+          <div class="text-[10px] uppercase tracking-[0.22em] font-bold mb-2" style="color:${accent.color}">Interactive Plate · Live Simulator</div>
+          <h4 class="font-book text-xl font-bold text-[#1B1710]">Try OpenDive Voice Pill</h4>
+          <p class="text-xs text-[#564D3E] mt-1 mb-4">Click a preset English/Hinglish command or type your own to preview how OpenDive's floating desktop pill responds.</p>
+          <div class="rounded-xl bg-[#1E1C15] text-[#F3EAD6] p-4 shadow-inner border border-[#C7AA7A]/30">
+            <div class="flex items-center gap-3 mb-3">
+              <div id="odOrb" class="w-9 h-9 rounded-full bg-gradient-to-tr from-[#C7AA7A] to-[#8C3B22] flex items-center justify-center text-xs font-bold text-[#1D1A14] transition-transform">🎙</div>
+              <div class="flex-1">
+                <div class="text-[11px] uppercase tracking-wider text-[#C7AA7A]">OpenDive v1.4.0 · Ready</div>
+                <div id="odStatus" class="text-xs text-[#E6D5B3]">Listening via Ctrl+Shift...</div>
+              </div>
+            </div>
+            <div id="odLog" class="text-xs bg-black/30 rounded-lg p-3 min-h-[74px] text-[#E9DCBE] leading-relaxed">Try saying: "Open VS Code and start FocusDock 25 min timer"</div>
+            <div class="flex flex-wrap gap-1.5 mt-3">
+              <button type="button" data-od-cmd="Open VS Code and launch study workspace" class="od-preset text-[11px] px-2.5 py-1 rounded-full bg-[#C7AA7A]/20 hover:bg-[#C7AA7A]/35 text-[#F3EAD6]">Study Workspace</button>
+              <button type="button" data-od-cmd="Downloads folder ko sort kar do" class="od-preset text-[11px] px-2.5 py-1 rounded-full bg-[#C7AA7A]/20 hover:bg-[#C7AA7A]/35 text-[#F3EAD6]">Hinglish Sort</button>
+              <button type="button" data-od-cmd="Take screenshot and mask API keys" class="od-preset text-[11px] px-2.5 py-1 rounded-full bg-[#C7AA7A]/20 hover:bg-[#C7AA7A]/35 text-[#F3EAD6]">Mask Keys</button>
+            </div>
+            <div class="flex gap-2 mt-3">
+              <input id="odInput" type="text" placeholder="Type a desktop command..." class="flex-1 px-3 py-1.5 rounded-lg bg-[#2B271D] border border-[#C7AA7A]/30 text-xs text-white placeholder-[#9B8E74] focus:outline-none" />
+              <button id="odRunBtn" type="button" class="px-3.5 py-1.5 rounded-lg bg-[#F3EAD6] text-[#1D1A14] text-xs font-bold hover:bg-white">Run</button>
+            </div>
+          </div>
+        `;
+      }
+      if (ch.playground === 'leakguard') {
+        return `
+          <div class="text-[10px] uppercase tracking-[0.22em] font-bold mb-2" style="color:${accent.color}">Interactive Plate · Live Secret Redactor</div>
+          <h4 class="font-book text-xl font-bold text-[#1B1710]">Test LeakGuard Offline</h4>
+          <p class="text-xs text-[#564D3E] mt-1 mb-3">Paste any text with API keys, emails, or PAN numbers—mask them before sending to AI, then restore in 1 click.</p>
+          <textarea id="lgText" rows="5" class="w-full rounded-xl bg-white/80 border border-[#564D3E]/30 p-3 text-xs font-mono text-[#1D1A14] focus:outline-none">OPENAI_API_KEY=sk-proj-9a8f7e6d5c4b3a210987654321
+GITHUB_TOKEN=ghp_ValyrianCipherDemoToken987654
+CONTACT=dev@valyriancipher.in
+PAN=ABCDE1234F</textarea>
+          <div class="flex flex-wrap gap-2 mt-3">
+            <button id="lgMaskBtn" type="button" class="px-4 py-2 rounded-full bg-[#2F4836] text-[#F3EAD6] text-xs font-bold hover:opacity-90">Mask Secrets</button>
+            <button id="lgRestoreBtn" type="button" class="px-4 py-2 rounded-full border border-[#1D1A14]/30 text-[#1D1A14] text-xs font-bold hover:bg-black/5">Restore Originals</button>
+          </div>
+          <div id="lgStatus" class="text-[11px] text-[#564D3E] mt-2 font-medium">Ready — 100% local regex redaction in your browser.</div>
+        `;
+      }
+      if (ch.playground === 'crashrewind') {
+        return `
+          <div class="text-[10px] uppercase tracking-[0.22em] font-bold mb-2" style="color:${accent.color}">Interactive Plate · 60s Timeline Scrubber</div>
+          <h4 class="font-book text-xl font-bold text-[#1B1710]">Rewind a Simulated Crash</h4>
+          <p class="text-xs text-[#564D3E] mt-1 mb-3">Drag the slider to scrub through captured change-only local frames from the last 60 seconds.</p>
+          <div class="rounded-xl bg-[#1E1C15] text-[#F3EAD6] p-4 border border-[#C7AA7A]/30">
+            <div class="flex items-center justify-between text-[11px] text-[#C7AA7A] mb-2">
+              <span id="crWindow">VS Code — main.py</span>
+              <span id="crTime">-00:45s</span>
+            </div>
+            <div id="crFrame" class="rounded-lg bg-black/40 p-3.5 text-xs font-mono text-[#E9DCBE] min-h-[78px] leading-relaxed">Editing fetch_data() before running test build...</div>
+            <input id="crSlider" type="range" min="0" max="4" value="1" class="w-full mt-4 accent-[#C7AA7A]" />
+            <div class="flex justify-between text-[10px] text-[#9B8E74] mt-1">
+              <span>-60s</span><span>-45s</span><span>-30s</span><span>-15s</span><span>Crash (0s)</span>
+            </div>
+          </div>
+        `;
+      }
+      if (ch.playground === 'mischat') {
+        return `
+          <div class="text-[10px] uppercase tracking-[0.22em] font-bold mb-2" style="color:${accent.color}">Live WebRTC App · v1.0.0 Windows + Web</div>
+          <h4 class="font-book text-xl font-bold text-[#1B1710]">Launch or Download Mischat</h4>
+          <p class="text-xs text-[#564D3E] mt-1 mb-4">Mischat lets you chat, voice call, and video call with friends over WebRTC without a SIM card or phone number.</p>
+          <div class="space-y-2">
+            <a href="https://valyriancipher.github.io/mischat/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg bg-white/75 border border-[#2F4836]/25 hover:bg-white transition-colors">
+              <span class="text-xs font-bold text-[#1D1A14]">1. Open Mischat Live in Browser</span><span class="text-xs font-bold text-[#2F4836]">Launch ↗</span>
+            </a>
+            <a href="https://github.com/valyriancipher/mischat/releases" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg bg-white/75 border border-[#2F4836]/25 hover:bg-white transition-colors">
+              <span class="text-xs font-bold text-[#1D1A14]">2. Download Mischat_Windows.zip (v1.0.0)</span><span class="text-xs font-bold text-[#2F4836]">Download ↗</span>
+            </a>
+            <a href="https://github.com/valyriancipher/mischat" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg bg-white/75 border border-[#2F4836]/25 hover:bg-white transition-colors">
+              <span class="text-xs font-bold text-[#1D1A14]">3. View Source Code on GitHub</span><span class="text-xs font-bold text-[#2F4836]">Repo ↗</span>
+            </a>
+          </div>
+        `;
+      }
+      if (ch.playground === 'cbse2027') {
+        return `
+          <div class="text-[10px] uppercase tracking-[0.22em] font-bold mb-2" style="color:${accent.color}">Live Web Study Hub · Class 10</div>
+          <h4 class="font-book text-xl font-bold text-[#1B1710]">Open CBSE 2027 Studio</h4>
+          <p class="text-xs text-[#564D3E] mt-1 mb-4">Board exam prep hub with curated Class 10 2027 sample papers and direct study resources.</p>
+          <div class="space-y-2">
+            <a href="https://valyriancipher.github.io/cbse-2027-studio/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg bg-white/75 border border-[#632934]/25 hover:bg-white transition-colors">
+              <span class="text-xs font-bold text-[#1D1A14]">Launch CBSE 2027 Studio</span><span class="text-xs font-bold text-[#632934]">Open ↗</span>
+            </a>
+          </div>
+        `;
+      }
+      if (ch.playground === 'valyrianpicks') {
+        return `
+          <div class="text-[10px] uppercase tracking-[0.22em] font-bold mb-2" style="color:${accent.color}">Live Curated Storefront · Amazon.in Finds</div>
+          <h4 class="font-book text-xl font-bold text-[#1B1710]">Browse Handpicked Gear</h4>
+          <p class="text-xs text-[#564D3E] mt-1 mb-4">ValyrianPicks showcases curated watches and retro mini cameras with real product photos, verified specs, and direct Amazon.in links.</p>
+          <div class="space-y-2">
+            <a href="https://valyriancipher.github.io/picks/#showcase" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg bg-white/75 border border-[#2F4836]/25 hover:bg-white transition-colors">
+              <span class="text-xs font-bold text-[#1D1A14]">1. Interactive Product Showcase</span><span class="text-xs font-bold text-[#2F4836]">Open ↗</span>
+            </a>
+            <a href="https://valyriancipher.github.io/picks/#catalog" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg bg-white/75 border border-[#2F4836]/25 hover:bg-white transition-colors">
+              <span class="text-xs font-bold text-[#1D1A14]">2. All 5 Picks (Watches &amp; Mini Cameras)</span><span class="text-xs font-bold text-[#2F4836]">Open ↗</span>
+            </a>
+            <a href="https://valyriancipher.github.io/picks/#amazon-search" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg bg-white/75 border border-[#2F4836]/25 hover:bg-white transition-colors">
+              <span class="text-xs font-bold text-[#1D1A14]">3. Search Anything on Amazon.in</span><span class="text-xs font-bold text-[#2F4836]">Open ↗</span>
+            </a>
+          </div>
+          <p class="text-[11px] text-[#6B5F47] mt-4"><em>As an Amazon Associate I earn from qualifying purchases.</em></p>
+        `;
+      }
+      if (ch.playground === 'clearrupee') {
+        return `
+          <div class="text-[10px] uppercase tracking-[0.22em] font-bold mb-2" style="color:${accent.color}">Live Web Edition · 5 Everyday Tools</div>
+          <h4 class="font-book text-xl font-bold text-[#1B1710]">Jump Straight Into a Tool</h4>
+          <p class="text-xs text-[#564D3E] mt-1 mb-4">ClearRupee runs live in your browser with verified Dec 2026 Indian telecom, fuel, EMI GST, and CBSE board book data.</p>
+          <div class="space-y-2">
+            <a href="https://valyriancipher.github.io/clearrupee/#emi" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg bg-white/75 border border-[#2F4836]/25 hover:bg-white transition-colors">
+              <span class="text-xs font-bold text-[#1D1A14]">1. No-Cost EMI GST Trap Checker</span><span class="text-xs font-bold text-[#2F4836]">Open ↗</span>
+            </a>
+            <a href="https://valyriancipher.github.io/clearrupee/#recharge" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg bg-white/75 border border-[#2F4836]/25 hover:bg-white transition-colors">
+              <span class="text-xs font-bold text-[#1D1A14]">2. SIM Recharge Truth Finder (₹/day)</span><span class="text-xs font-bold text-[#2F4836]">Open ↗</span>
+            </a>
+            <a href="https://valyriancipher.github.io/clearrupee/#ev" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg bg-white/75 border border-[#2F4836]/25 hover:bg-white transition-colors">
+              <span class="text-xs font-bold text-[#1D1A14]">3. EV vs. Petrol 5-Year Calculator</span><span class="text-xs font-bold text-[#2F4836]">Open ↗</span>
+            </a>
+            <a href="https://valyriancipher.github.io/clearrupee/#books" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg bg-white/75 border border-[#2F4836]/25 hover:bg-white transition-colors">
+              <span class="text-xs font-bold text-[#1D1A14]">4. CBSE Class 10 &amp; 12 Board Books</span><span class="text-xs font-bold text-[#2F4836]">Open ↗</span>
+            </a>
+          </div>
+        `;
+      }
+      return `
+        <div class="text-[10px] uppercase tracking-[0.22em] font-bold mb-2" style="color:${accent.color}">Field Notes &amp; Quick Start</div>
+        <h4 class="font-book text-xl font-bold text-[#1B1710]">About This Edition</h4>
+        <p class="text-sm text-[#4A4133] mt-2 leading-relaxed">${ch.tagline}. Built to run locally on your machine with zero telemetry, zero subscriptions, and transparent open-source code.</p>
+        <div class="mt-5 p-4 rounded-xl bg-white/65 border border-[#564D3E]/20 space-y-2.5 text-xs">
+          <div class="flex justify-between"><span class="text-[#6B5F47]">Volume</span><span class="font-semibold text-[#1D1A14]">${accent.label}</span></div>
+          <div class="flex justify-between"><span class="text-[#6B5F47]">Distribution</span><span class="font-semibold text-[#1D1A14]">Open Source (GitHub)</span></div>
+          <div class="flex justify-between"><span class="text-[#6B5F47]">Privacy</span><span class="font-semibold text-[#2F4836]">100% Offline &amp; Local</span></div>
+        </div>
+        <div class="mt-5">
+          <div class="text-[10px] uppercase tracking-widest text-[#6B5F47] mb-1.5 font-semibold">Clone Repository</div>
+          <div class="flex items-center gap-2 bg-[#1E1C15] text-[#E9DCBE] rounded-lg px-3 py-2 text-[11px] font-mono">
+            <span class="truncate flex-1">git clone ${ch.repo}.git</span>
+            <button type="button" data-copy="git clone ${ch.repo}.git" class="copy-btn px-2.5 py-1 rounded bg-[#F3EAD6] text-[#1D1A14] font-sans font-bold text-[10px] hover:bg-white shrink-0">Copy</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function buildChapterVideo(ch, roman) {
+      return `
+        <div class="mb-5 rounded-xl overflow-hidden bg-[#090E0C] border border-[#564D3E]/30 shadow-lg relative group">
+          <video id="chapterExplainerVideo" src="videos/${ch.id}.mp4" autoplay playsinline loop class="w-full aspect-video object-cover block bg-[#090E0C]"></video>
+          <div class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-black/65 backdrop-blur-sm border border-white/15 text-[10px] font-bold uppercase tracking-[0.14em] text-[#34D399] flex items-center gap-1.5 pointer-events-none">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#10B981] animate-pulse"></span>
+            Ch. ${roman} Explainer
+          </div>
+          <div class="absolute bottom-2.5 right-2.5 flex items-center gap-1.5">
+            <button id="vidPlayBtn" type="button" aria-label="Pause or play video"
+                    class="px-2.5 py-1 rounded-full bg-black/70 hover:bg-black/90 text-white text-[10px] font-bold border border-white/15 backdrop-blur-sm transition-colors">
+              ❚❚ Pause
+            </button>
+            <button id="vidMuteBtn" type="button" aria-label="Toggle video sound"
+                    class="px-2.5 py-1 rounded-full bg-[#10B981] hover:bg-[#059669] text-[#06120D] text-[10px] font-bold shadow transition-colors">
+              🔊 Sound On
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function wireChapterVideo() {
+      const vid = document.getElementById('chapterExplainerVideo');
+      const muteBtn = document.getElementById('vidMuteBtn');
+      const playBtn = document.getElementById('vidPlayBtn');
+      if (!vid) return;
+
+      const syncMute = () => {
+        if (!muteBtn) return;
+        if (vid.muted) {
+          muteBtn.textContent = '🔇 Tap for Sound';
+          muteBtn.className = 'px-2.5 py-1 rounded-full bg-[#FF4D00] hover:bg-[#E04300] text-white text-[10px] font-bold shadow transition-colors';
+        } else {
+          muteBtn.textContent = '🔊 Sound On';
+          muteBtn.className = 'px-2.5 py-1 rounded-full bg-[#10B981] hover:bg-[#059669] text-[#06120D] text-[10px] font-bold shadow transition-colors';
+        }
+      };
+
+      const syncPlay = () => {
+        if (!playBtn) return;
+        playBtn.textContent = vid.paused ? '▶ Play' : '❚❚ Pause';
+      };
+
+      // Try unmuted autoplay first (works on user click); gracefully fall back to muted autoplay
+      vid.muted = false;
+      const p = vid.play();
+      if (p && typeof p.catch === 'function') {
+        p.catch(() => {
+          vid.muted = true;
+          vid.play().catch(() => {});
+          syncMute();
+        });
+      }
+      syncMute();
+      syncPlay();
+
+      if (muteBtn) {
+        muteBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          vid.muted = !vid.muted;
+          if (vid.paused) vid.play().catch(() => {});
+          syncMute();
+          syncPlay();
+        });
+      }
+      if (playBtn) {
+        playBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (vid.paused) vid.play().catch(() => {});
+          else vid.pause();
+          syncPlay();
+        });
+      }
+    }
+
+    function closeBookModal() {
+      const vid = document.getElementById('chapterExplainerVideo');
+      if (vid) {
+        vid.pause();
+        vid.currentTime = 0;
+      }
+      document.getElementById('bookModal').classList.add('hidden');
+    }
+
+    function openChapter(idx) {
+      activeChapterIdx = (idx + CHAPTERS.length) % CHAPTERS.length;
+      const ch = CHAPTERS[activeChapterIdx];
+      const roman = ROMAN[activeChapterIdx] || String(activeChapterIdx + 1);
+      const accent = ACCENTS[ch.category] || ACCENTS['Productivity'];
+
+      document.getElementById('modalChapterCounter').textContent = `Chapter ${roman} of ${ROMAN[CHAPTERS.length - 1]}`;
+      document.getElementById('bookSpreadBody').innerHTML = `
+        <!-- Left Page: Title, Engraved Plate & Highlights -->
+        <div class="p-6 sm:p-8 flex flex-col justify-between border-b md:border-b-0 md:border-r border-[#C2B08A]/60">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] uppercase tracking-[0.24em] font-bold" style="color:${accent.color}">Chapter ${roman} · ${ch.category}</span>
+              <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[#1D1A14]/10 text-[#1D1A14]">${ch.tag}</span>
+            </div>
+            <h3 class="font-book text-3xl sm:text-4xl font-bold text-[#1B1710] mt-2">${ch.name}</h3>
+            <p class="font-display italic text-xl text-[#5C4F3B]">${ch.subtitle}</p>
+
+            <div class="my-4 h-36 flex items-center justify-center">
+              <div class="w-40 h-36">${getMotifSvg(ch.motif, accent.color)}</div>
+            </div>
+
+            <ul class="space-y-2 text-xs sm:text-sm text-[#3A3226]">
+              ${ch.highlights.map(h => `<li class="flex items-start gap-2"><span style="color:${accent.color}" class="font-bold mt-0.5">✦</span><span>${h}</span></li>`).join('')}
+            </ul>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5 pt-6 mt-4 border-t border-[#C2B08A]/50">
+            <a href="${ch.liveUrl || ch.releases}" target="_blank" rel="noopener noreferrer"
+               class="px-4 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider text-[#F3EAD6] hover:opacity-90 transition-opacity"
+               style="background:${accent.color}">
+              ${ch.liveUrl ? 'Launch Live Website ↗' : 'Download Release ↗'}
+            </a>
+            <a href="${ch.repo}" target="_blank" rel="noopener noreferrer"
+               class="px-4 py-2.5 rounded-full border border-[#1D1A14]/30 text-[#1D1A14] text-xs font-bold uppercase tracking-wider hover:bg-black/5 transition-colors">
+              GitHub Source ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Page: Auto-Playing Explainer Video + Field Notes / Playground -->
+        <div class="p-6 sm:p-8 flex flex-col justify-center">
+          ${buildChapterVideo(ch, roman)}
+          ${buildRightPage(ch, accent)}
+        </div>
+      `;
+
+      wireChapterVideo();
+      wirePlayground(ch.playground);
+      document.getElementById('bookModal').classList.remove('hidden');
+      document.getElementById('menuDrawer').classList.add('hidden');
+    }
+
+    function wirePlayground(kind) {
+      if (kind === 'opendive') {
+        const log = document.getElementById('odLog');
+        const status = document.getElementById('odStatus');
+        const orb = document.getElementById('odOrb');
+        const input = document.getElementById('odInput');
+        const runCmd = (txt) => {
+          if (!txt.trim()) return;
+          orb.style.transform = 'scale(1.18)';
+          status.textContent = 'Executing local action...';
+          setTimeout(() => {
+            orb.style.transform = 'scale(1)';
+            status.textContent = 'Done · Ready for next command';
+            log.textContent = `✓ Heard: "${txt}" → Action dispatched safely on desktop with mouse-takeover guard active.`;
+          }, 320);
+        };
+        document.querySelectorAll('.od-preset').forEach(b => b.addEventListener('click', () => {
+          input.value = b.dataset.odCmd;
+          runCmd(b.dataset.odCmd);
+        }));
+        document.getElementById('odRunBtn').addEventListener('click', () => runCmd(input.value));
+        input.addEventListener('keydown', e => { if (e.key === 'Enter') runCmd(input.value); });
+      }
+      if (kind === 'leakguard') {
+        const box = document.getElementById('lgText');
+        const status = document.getElementById('lgStatus');
+        let backup = box.value;
+        document.getElementById('lgMaskBtn').addEventListener('click', () => {
+          backup = box.value;
+          let count = 0;
+          const masked = backup
+            .replace(/sk-[a-zA-Z0-9_-]{8,}/g, () => { count++; return '[OPENAI_KEY_REDACTED]'; })
+            .replace(/ghp_[a-zA-Z0-9]{8,}/g, () => { count++; return '[GITHUB_TOKEN_REDACTED]'; })
+            .replace(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g, () => { count++; return '[EMAIL_REDACTED]'; })
+            .replace(/\b[A-Z]{5}[0-9]{4}[A-Z]\b/g, () => { count++; return '[PAN_REDACTED]'; });
+          box.value = masked;
+          status.textContent = count > 0 ? `✓ Masked ${count} sensitive item(s) locally.` : 'No matching secrets found in text.';
+        });
+        document.getElementById('lgRestoreBtn').addEventListener('click', () => {
+          box.value = backup;
+          status.textContent = 'Restored original values locally.';
+        });
+      }
+      if (kind === 'crashrewind') {
+        const frames = [
+          { win: 'Browser — GitHub Docs', t: '-00:60s', body: 'Reading SQLite WAL checkpoint docs before build...' },
+          { win: 'VS Code — main.py', t: '-00:45s', body: 'Editing fetch_data() before running test build...' },
+          { win: 'Terminal — pytest', t: '-00:30s', body: 'Running 14 unit tests · 13 passed, 1 warning on null payload.' },
+          { win: 'App Preview — Local', t: '-00:15s', body: 'Clicked Export Report button with empty date range.' },
+          { win: 'Crash Snapshot — 0s', t: '00:00s', body: 'TypeError: Cannot read properties of undefined → Ready to export 60s Replay GIF!' }
+        ];
+        const slider = document.getElementById('crSlider');
+        const update = () => {
+          const f = frames[Number(slider.value)] || frames[0];
+          document.getElementById('crWindow').textContent = f.win;
+          document.getElementById('crTime').textContent = f.t;
+          document.getElementById('crFrame').textContent = f.body;
+        };
+        slider.addEventListener('input', update);
+        update();
+      }
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => t.classList.add('hidden'), 2400);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast('Copied to clipboard!')).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('Copied to clipboard!'); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    const POLICIES = {
+      about: `<div class="text-[10px] uppercase tracking-[0.24em] text-[#8C3B22] font-bold">About Valyriancipher</div>
+              <h3 class="font-book text-2xl font-bold mt-1 mb-3">Independent Offline Software Studio</h3>
+              <p class="text-sm leading-relaxed text-[#3A3226]">Valyriancipher builds fast, offline-first Windows desktop utilities and transparent web tools from India. All 17 desktop apps are open source on GitHub with zero telemetry, alongside <strong>ClearRupee</strong>—our free Indian consumer calculator hub.</p>`,
+      privacy: `<div class="text-[10px] uppercase tracking-[0.24em] text-[#8C3B22] font-bold">Privacy Policy</div>
+                <h3 class="font-book text-2xl font-bold mt-1 mb-3">Zero Personal Data Collected</h3>
+                <p class="text-sm leading-relaxed text-[#3A3226] mb-3">Our tools and browser playgrounds run locally in your browser without requiring accounts. We use Google AdSense to help keep these tools free; Google and third-party vendors may use advertising cookies, which you can manage anytime in Google Ads Settings.</p>
+                <p class="text-sm leading-relaxed text-[#3A3226]">ClearRupee and ValyrianPicks participate in Amazon Associates India (<em>As an Amazon Associate I earn from qualifying purchases</em>).</p>`,
+      contact: `<div class="text-[10px] uppercase tracking-[0.24em] text-[#8C3B22] font-bold">Contact</div>
+                <h3 class="font-book text-2xl font-bold mt-1 mb-3">Reach Valyriancipher</h3>
+                <p class="text-sm leading-relaxed text-[#3A3226] mb-3">Bug reports, feature ideas, or sponsorships:</p>
+                <ul class="text-sm space-y-2 text-[#1D1A14]">
+                  <li><strong>Email:</strong> <a href="mailto:valyriancipher1001@gmail.com" class="underline">valyriancipher1001@gmail.com</a></li>
+                  <li><strong>GitHub:</strong> <a href="https://github.com/valyriancipher" target="_blank" rel="noopener noreferrer" class="underline">github.com/valyriancipher</a></li>
+                  <li><strong>Support:</strong> <a href="https://www.buymeacoffee.com/valyriancipher" target="_blank" rel="noopener noreferrer" class="underline">buymeacoffee.com/valyriancipher</a></li>
+                </ul>`
+    };
+
+    // Global delegated event listeners
+    document.addEventListener('click', (e) => {
+      const openEl = e.target.closest('[data-open-idx]');
+      if (openEl) { openChapter(Number(openEl.dataset.openIdx)); return; }
+
+      const trioBtn = e.target.closest('.trio-btn');
+      if (trioBtn) { activeTrio = Number(trioBtn.dataset.trio); renderHero(); return; }
+
+      const catBtn = e.target.closest('.cat-btn');
+      if (catBtn) { activeCategory = catBtn.dataset.cat; renderCategories(); renderChapters(); return; }
+
+      const copyBtn = e.target.closest('.copy-btn');
+      if (copyBtn) { copyText(copyBtn.dataset.copy); return; }
+
+      const polBtn = e.target.closest('.policy-trigger');
+      if (polBtn) {
+        document.getElementById('policyModalContent').innerHTML = POLICIES[polBtn.dataset.policy] || '';
+        document.getElementById('policyModal').classList.remove('hidden');
+        return;
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeBookModal();
+        document.getElementById('menuDrawer').classList.add('hidden');
+        document.getElementById('policyModal').classList.add('hidden');
+      }
+      if (!document.getElementById('bookModal').classList.contains('hidden')) {
+        if (e.key === 'ArrowLeft') openChapter(activeChapterIdx - 1);
+        if (e.key === 'ArrowRight') openChapter(activeChapterIdx + 1);
+      }
+    });
+
+    document.getElementById('searchInput').addEventListener('input', (e) => { searchQuery = e.target.value; renderChapters(); });
+    document.getElementById('viewShelfBtn').addEventListener('click', () => { viewMode = 'shelf'; renderChapters(); });
+    document.getElementById('viewIndexBtn').addEventListener('click', () => { viewMode = 'index'; renderChapters(); });
+    document.getElementById('resetFilterBtn').addEventListener('click', () => { activeCategory = 'All'; searchQuery = ''; document.getElementById('searchInput').value = ''; renderCategories(); renderChapters(); });
+    document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('menuDrawer').classList.remove('hidden'));
+    document.getElementById('closeMenuBtn').addEventListener('click', () => document.getElementById('menuDrawer').classList.add('hidden'));
+    document.getElementById('menuDrawer').addEventListener('click', (e) => { if (e.target.id === 'menuDrawer') e.target.classList.add('hidden'); });
+    document.getElementById('closeBookBtn').addEventListener('click', closeBookModal);
+    document.getElementById('bookModal').addEventListener('click', (e) => { if (e.target.id === 'bookModal') closeBookModal(); });
+    document.getElementById('prevChapterBtn').addEventListener('click', () => openChapter(activeChapterIdx - 1));
+    document.getElementById('nextChapterBtn').addEventListener('click', () => openChapter(activeChapterIdx + 1));
+    document.getElementById('closePolicyBtn').addEventListener('click', () => document.getElementById('policyModal').classList.add('hidden'));
+    document.getElementById('policyModal').addEventListener('click', (e) => { if (e.target.id === 'policyModal') e.target.classList.add('hidden'); });
+
+    // Initial render
+    renderHero();
+    renderCategories();
+    renderChapters();
+    renderDrawerList();
+  </script>
+</body>
+</html>
