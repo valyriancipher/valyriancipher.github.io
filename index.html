@@ -8,11 +8,11 @@
   <meta name="google-adsense-account" content="ca-pub-1055293481037434" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1055293481037434" crossorigin="anonymous"></script>
   <title>Valyriancipher — Field Manuals &amp; Software Compendium</title>
-  <meta name="description" content="The Valyriancipher Compendium: 25 software chapters — offline Windows utilities, Mischat WebRTC, ClearRupee India calculators, and ValyrianPicks curated finds." />
+  <meta name="description" content="The Valyriancipher Compendium: 26 software chapters — offline Windows utilities, Mischat WebRTC, ClearRupee India calculators, and ValyrianPicks curated finds." />
   <link rel="canonical" href="https://valyriancipher.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://valyriancipher.github.io/" />
-  <meta property="og:title" content="Field Manuals by Valyriancipher — 25 Open-Source Apps &amp; Web Hubs" />
+  <meta property="og:title" content="Field Manuals by Valyriancipher — 26 Open-Source Apps &amp; Web Hubs" />
   <meta property="og:description" content="Offline-first Windows desktop utilities, Mischat WebRTC, ClearRupee consumer calculators, and ValyrianPicks curated Amazon.in finds." />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -269,7 +269,7 @@
       <!-- Section Header -->
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
         <div>
-          <div class="text-[11px] uppercase tracking-[0.24em] text-[#C7AA7A] mb-2">Complete Compendium · Chapters I–XXV</div>
+          <div class="text-[11px] uppercase tracking-[0.24em] text-[#C7AA7A] mb-2">Complete Compendium · Chapters I–XXVI</div>
           <h2 class="font-display italic text-4xl sm:text-5xl font-semibold text-[#F3EAD6] leading-none">All Chapters of the Book</h2>
           <p class="text-sm text-[#B4A68B] mt-2.5 max-w-xl">Every offline Windows utility and web hub built by Valyriancipher, bound as its own illustrated chapter. Open any volume to inspect highlights, grab the release, or test live browser playgrounds.</p>
         </div>
@@ -384,7 +384,7 @@
       <!-- Bottom Page Turn Bar -->
       <div class="bg-[#231F17] text-[#E6D5B3] px-5 py-3 flex items-center justify-between text-xs border-t border-[#C7AA7A]/25">
         <button id="prevChapterBtn" type="button" class="flex items-center gap-1.5 font-semibold hover:text-white transition-colors">← Previous Chapter</button>
-        <span id="modalChapterCounter" class="font-display italic text-base text-[#C7AA7A]">Chapter I of XXV</span>
+        <span id="modalChapterCounter" class="font-display italic text-base text-[#C7AA7A]">Chapter I of XXVI</span>
         <button id="nextChapterBtn" type="button" class="flex items-center gap-1.5 font-semibold hover:text-white transition-colors">Next Chapter →</button>
       </div>
     </div>
@@ -402,7 +402,7 @@
   <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-full bg-[#F3EAD6] text-[#1D1A14] text-xs font-bold shadow-xl border border-[#8C3B22]/30"></div>
 
   <script>
-    const ROMAN = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','XXIII','XXIV','XXV'];
+    const ROMAN = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','XXIII','XXIV','XXV','XXVI'];
 
     const ACCENTS = {
       'AI & Voice': { color: '#8C3B22', soft: '#B85A3A', label: 'Vol. I · AI & Voice' },
@@ -718,6 +718,19 @@
           '0.8-second 16-FSK sound-chirp handshake pairs nearby devices with zero login or Bluetooth',
           'Direct peer-to-peer WebRTC streaming in 64 KB chunks for photos, videos, audio, and PDFs',
           'Includes offline Pure Sound Text mode and Swiss Radar loopback self-test'
+        ]
+      },
+      {
+        id: 'valyriancam', name: 'ValyrianCam', subtitle: 'Wireless Cam & PDF Scanner',
+        tagline: 'Zero-install WebRTC phone-to-PC wireless webcam & overhead notebook PDF scanner',
+        category: 'Productivity', tag: 'v1.0.0 Live', motif: 'compass',
+        liveUrl: 'https://valyriancipher.github.io/cam/',
+        repo: 'https://github.com/valyriancipher/cam',
+        releases: 'https://github.com/valyriancipher/cam/releases',
+        highlights: [
+          'Scan one QR code to stream rear phone camera to PC over direct WebRTC',
+          'Real-time Doc Scan B&W & Notes Boost paper whitening with A4 guide',
+          'Snap multiple notebook pages with Spacebar and export A4 PDF locally'
         ]
       }
     ];
