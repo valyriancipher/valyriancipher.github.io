@@ -1,0 +1,29 @@
+name: Web CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate HTML and JS files
+        run: |
+          python3 - << 'EOF'
+          import os, glob, subprocess, sys
+          assert os.path.isfile("index.html"), "Missing index.html"
+          with open("index.html", "r", encoding="utf-8", errors="replace") as f:
+              html = f.read()
+          assert len(html) > 200, "index.html appears empty"
+          assert "<title" in html.lower(), "index.html missing <title>"
+          js_files = [p for p in glob.glob("**/*.js", recursive=True) if "node_modules" not in p]
+          for js in js_files:
+              res = subprocess.run(["node", "--check", js], capture_output=True, text=True)
+              if res.returncode != 0:
+                  print(f"JS syntax error in {js}:\n{res.stderr}", file=sys.stderr)
+                  sys.exit(1)
+          print(f"Validated index.html and {len(js_files)} JS file(s) successfully.")
+          EOF
